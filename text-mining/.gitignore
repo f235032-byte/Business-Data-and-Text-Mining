@@ -1,0 +1,20 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+dist/
+build/
+*.spec
+# Local dataset and generated model artifacts
+data/raw/*.csv
+data/cleaned/*.csv
+models/*.joblib
+# Generated outputs; committed aggregate snapshots live in outputs/summary/
+outputs/*.csv
+outputs/*.json
+outputs/charts/*.png
+outputs/confusion_matrices/*.png

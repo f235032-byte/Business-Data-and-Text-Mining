@@ -1,0 +1,6 @@
+step,before,removed,remaining
+Missing text,2000,0,2000
+Invalid rating,2000,0,2000
+Duplicate normalized text,2000,5,1995
+Fewer than three words,1995,2,1993
+Empty after stopword removal,1993,0,1993
